@@ -2,7 +2,7 @@
 
 I study computer science at the University of Washington. I design levels in Unity and build mini-games in Godot.
 
-**[Portfolio ↗](https://cyn30.github.io/)** &nbsp; · &nbsp; [Play CodePet](https://cyn30.github.io/codepet/) &nbsp; · &nbsp; [Hall of Falling Thunder](https://cyn30.github.io/#thunder) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/yunuo-chen-21b310390)
+**[Portfolio](https://cyn30.github.io/)** · [Play CodePet](https://cyn30.github.io/codepet/) · [Thunder](https://cyn30.github.io/#thunder "Hall of Falling Thunder") · [LinkedIn](https://www.linkedin.com/in/yunuo-chen-21b310390)
 
 <details>
 <summary>Side quest</summary>
